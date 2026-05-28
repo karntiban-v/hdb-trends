@@ -1,0 +1,44 @@
+/* src/index.css */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+ 
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #F4F7FB;
+  color: #222;
+  line-height: 1.6;
+}
+ 
+h1 { font-size: 1.8rem; color: #1F5C99; margin-bottom: 0.75rem; }
+h2 { font-size: 1.3rem; color: #1A3A5C; margin-bottom: 0.5rem; }
+ 
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity 0.2s;
+}
+button:hover { opacity: 0.85; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+ 
+select, input {
+  font-family: inherit;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #ccd6e0;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  outline: none;
+}
+select:focus, input:focus { border-color: #1F5C99; }
+ 
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+th { background: #1F5C99; color: #fff; padding: 0.6rem 0.8rem; text-align: left; }
+td { padding: 0.5rem 0.8rem; border-bottom: 1px solid #e0e8f0; }
+tr:nth-child(even) td { background: #f0f5fb; }
+tr:hover td { background: #ddeeff; }
+ 
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .nav-links  { display: none !important; }
+  .hamburger  { display: block !important; }
+  h1          { font-size: 1.4rem; }
+  div[style*='padding: 2rem'] { padding: 1rem !important; }
+}
