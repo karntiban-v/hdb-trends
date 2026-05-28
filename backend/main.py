@@ -5,8 +5,12 @@ from routers import trends, search, map_data, comparison
 app = FastAPI(title='HDB Insights API')
 
 app.add_middleware(CORSMiddleware,
-    allow_origins=['*'],
-    allow_methods=['*'], allow_headers=['*'])
+    allow_origins=[
+        'http://localhost:3000',
+        'https://hdb-trends.vercel.app'
+    ],
+    allow_methods=['*'],
+    allow_headers=['*'])
 
 app.include_router(trends.router,     prefix='/api/trends')
 app.include_router(search.router,     prefix='/api/search')
