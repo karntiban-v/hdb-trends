@@ -1,7 +1,6 @@
 // src/pages/Search.js
 import { useState, useEffect } from 'react';
 import axios from 'axios';
-import FilterBar from '../components/Filterbar.js';  // ← new import
 
 const API = process.env.REACT_APP_API_URL || 'http://localhost:8000';
 
